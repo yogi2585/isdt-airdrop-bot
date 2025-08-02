@@ -1,0 +1,1 @@
+# isdt-airdrop-bot
